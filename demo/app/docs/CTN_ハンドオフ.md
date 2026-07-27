@@ -66,7 +66,7 @@
 
 ## 6. リポジトリと参照資料
 
-- リポジトリ：`splaika/ctn-prototype`（public）。デモは `demo/` ディレクトリ配下に自己完結で作成（ルート直下の既存HTML群は変更しない）。
+- リポジトリ：`Seven-to-One/ctn-prototype`（public）。デモは `demo/` ディレクトリ配下に自己完結で作成（ルート直下の既存HTML群は変更しない）。
 - 参照：`ctn-dataverse-columns.html`（XSD由来の列定義）、`ctn-xsd-mapping.html`（マッピング）、`ctn-ux-react-standalone.html`（UI流用元）、`ctn-deadline-rules.html`（期限ルール）、`ctn-code-tables.html`（コード表）。
 - README必須記載：デモの位置づけ（Power Platform本番の模擬であること）、簡略XSDの注意、要確認19件の一覧、起動手順（`npm install && npm run dev` 一発を目標）。
 
@@ -74,7 +74,7 @@
 
 ```
 このディレクトリの CTN_ClaudeCode_デモ構築ハンドオフ.md と ctn-schema.json を読んでください。
-splaika/ctn-prototype リポジトリの demo/ 配下に、ハンドオフ第2節のアーキテクチャ
+Seven-to-One/ctn-prototype リポジトリの demo/ 配下に、ハンドオフ第2節のアーキテクチャ
 （Fastify+SQLite バックエンド／React+Vite フロントエンド）でデモシステムを構築してください。
 
 進め方:

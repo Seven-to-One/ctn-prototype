@@ -19,7 +19,7 @@
 
 ```bash
 # このリポジトリ(単一ソース demo/app を同梱)を clone
-git clone https://github.com/splaika/ctn-prototype.git
+git clone https://github.com/Seven-to-One/ctn-prototype.git
 cd ctn-prototype/ctn-spfx
 
 # あとは Claude Code に:

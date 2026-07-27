@@ -4,7 +4,7 @@
 
 ## 開く
 
-- **公開URL** — 👉 https://splaika.github.io/ctn-prototype/demo/
+- **公開URL** — 👉 https://seven-to-one.github.io/ctn-prototype/demo/
 - **ローカル** — [`index.html`](index.html) をブラウザで開くだけ（CSS/JSを全インラインした自己完結ファイル）
 
 ブラウザ内のダミーデータで動作し、リロードで初期状態に戻ります。
