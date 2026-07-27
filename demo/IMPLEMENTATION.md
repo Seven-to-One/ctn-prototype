@@ -2,7 +2,7 @@
 
 治験届（CTN: Clinical Trial Notification）の作成・変更・提出を管理する、**本番（Power Platform）を意識したUIデモ**の設計・実装記録です。会話を通じた要件の変遷と、最終的な実装内容を言語化しています。
 
-- **公開デモ**: https://splaika.github.io/ctn-prototype/demo/
+- **公開デモ**: https://seven-to-one.github.io/ctn-prototype/demo/
 - **スタック**: React 18 + TypeScript + Vite（Power Apps Code App 構成）
 - **単一ソース**: [`ctn-schema.json`](app/src/ctn/ctn-schema.json)（14テーブル / 154列 / 16選択肢 / リレーション16 / サーバーロジック16）
 

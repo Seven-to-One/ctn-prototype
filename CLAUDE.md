@@ -2,7 +2,7 @@
 
 治験届（CTN: Clinical Trial Notification）管理システム（本番想定UIデモ）。
 React + TypeScript + Vite。単一ソース `src/ctn/ctn-schema.json`。デモ本体は
-`splaika/ctn-prototype` の `demo/` に同期・公開。
+`Seven-to-One/ctn-prototype` の `demo/` に同期・公開。
 
 ---
 

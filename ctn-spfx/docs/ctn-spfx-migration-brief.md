@@ -1,7 +1,7 @@
 # 実装ブリーフ: CTN Suite の SPFx + SharePoint リスト移植
 
 > このドキュメントは Claude Code への実装指示書です。対象リポジトリは
-> **https://github.com/splaika/ctn-prototype**(治験届 CTN 管理システム)。
+> **https://github.com/Seven-to-One/ctn-prototype**(治験届 CTN 管理システム)。
 > 必ず先にリポジトリ直下の `CLAUDE.md`(届出回数・変更回数の採番ツリー原則)と
 > `demo/app/docs/CTN_ハンドオフ.md` を読んでから着手すること。
 > 本ブリーフはそれらに「SharePoint 版のデータ層・ホスティング」を追加する位置づけであり、
@@ -192,7 +192,7 @@ Phase 1〜4 の全成果物(`.sppkg`、テスト済みリポジトリ、プロ�
 
 ## 10. 参照
 
-- 対象リポジトリ: https://github.com/splaika/ctn-prototype (`demo/app/` が本体)
+- 対象リポジトリ: https://github.com/Seven-to-One/ctn-prototype (`demo/app/` が本体)
 - ドメイン正: リポジトリ直下 `CLAUDE.md`、`demo/app/docs/CTN_ハンドオフ.md`、`demo/IMPLEMENTATION.md`
 - 既存 SharePoint 文書設計: `outputs/ctn-lp-static-safe-*/docs-html/sharepoint-design.html`
 - SPFx 互換性マトリクス: https://learn.microsoft.com/sharepoint/dev/spfx/compatibility
